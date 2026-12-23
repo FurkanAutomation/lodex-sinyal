@@ -1,3 +1,3 @@
-Wed 12/23/2026 22:34:08.16
-  TOPLAM  gecti=474  kaldi=31
-SONUC: 1 adim basarisiz
+Wed 12/23/2026 22:40:10.31
+  TOPLAM  gecti=3198  kaldi=0
+SONUC: HEPSI GECTI
