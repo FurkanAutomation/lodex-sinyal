@@ -1,2 +1,2 @@
-Wed 12/23/2026 17:24:07.28
-  TOPLAM  gecti=0  kaldi=0
+Wed 12/23/2026 17:29:43.74
+  TOPLAM  gecti=166  kaldi=0
