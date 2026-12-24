@@ -1,5 +1,3 @@
-Thu 12/24/2026 11:03:33.19
-  TOPLAM  gecti=23  kaldi=0
-  TOPLAM  gecti=3306  kaldi=0
-SONUC: HEPSI GECTI
-SONUC: HEPSI GECTI
+Thu 12/24/2026 11:03:56.70
+  TOPLAM  gecti=1  kaldi=0 
+SONUC: BITTI 
